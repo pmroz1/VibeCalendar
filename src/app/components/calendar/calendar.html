@@ -1,0 +1,22 @@
+<div class="flex flex-column gap-4">
+    <p-datepicker 
+        [(ngModel)]="selectedDate" 
+        [inline]="true" 
+        styleClass="w-full"
+        class="w-full block">
+    </p-datepicker>
+
+    @if (formattedDate; as d) {
+        @if (hasEntry(d)) {
+            <app-statistics [date]="d"></app-statistics>
+        } @else {
+            <p-card styleClass="shadow-none border-none surface-50 text-center py-5">
+                <div class="flex flex-column align-items-center gap-3">
+                    <div class="text-4xl opacity-50">🍃</div>
+                    <div class="text-700 font-medium">No vibes recorded for this day</div>
+                    <div class="text-500 text-sm">Select today to add an entry</div>
+                </div>
+            </p-card>
+        }
+    }
+</div>

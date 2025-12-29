@@ -1,0 +1,13 @@
+:host ::ng-deep .large-rating {
+    gap: 0.5rem;
+    
+    .p-rating-item .p-rating-icon {
+        width: 2rem;
+        height: 2rem;
+        color: #e5e5ea;
+        
+        &.pi-star-fill {
+            color: #ffcc00;
+        }
+    }
+}

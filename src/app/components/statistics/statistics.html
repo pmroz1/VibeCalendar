@@ -1,0 +1,15 @@
+@if (entry(); as e) {
+    <p-card styleClass="shadow-none border-none">
+        <div class="flex flex-column align-items-center text-center mb-4">
+            <div class="text-500 mb-2">You felt</div>
+            <p-rating [ngModel]="e.mood" [readonly]="true" [stars]="5" styleClass="large-rating mb-3"></p-rating>
+            <div class="font-bold text-2xl" [style.color]="getMoodColor(e.mood)">{{ getMoodLabel(e.mood) }}</div>
+        </div>
+
+        <div class="surface-50 border-round-xl p-4 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-full opacity-10" [style.background-color]="getMoodColor(e.mood)"></div>
+            <div class="text-500 text-sm font-semibold mb-2 uppercase relative z-1">Notes</div>
+            <p class="m-0 text-lg line-height-3 text-800 white-space-pre-wrap relative z-1">{{ e.notes }}</p>
+        </div>
+    </p-card>
+}

@@ -1,0 +1,21 @@
+<div class="container p-4 fade-in-up">
+  @if (isFirstTime()) {
+    <app-tutorial></app-tutorial>
+  } @else {
+    <div class="mb-5 text-center">
+        <h1 class="text-4xl font-bold m-0 mb-2 text-900">{{ greeting() }}</h1>
+        <p class="text-lg text-500 m-0">{{ today | date:'fullDate' }}</p>
+    </div>
+
+    @if (hasEntryForToday()) {
+      <app-statistics [date]="today" class="block mb-5"></app-statistics>
+    } @else {
+      <app-daily-input [date]="today" class="block mb-5"></app-daily-input>
+    }
+    
+    <div class="mt-6">
+        <h2 class="text-xl font-semibold mb-3 ml-2 text-700">Your History</h2>
+        <app-calendar></app-calendar>
+    </div>
+  }
+</div>

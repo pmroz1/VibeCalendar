@@ -1,0 +1,14 @@
+:host ::ng-deep .large-rating {
+    gap: 0.5rem;
+    
+    .p-rating-item .p-rating-icon {
+        width: 2.5rem;
+        height: 2.5rem;
+        color: #e5e5ea; /* Apple system gray 5 */
+        
+        &.pi-star-fill {
+            color: #ffcc00; /* Happy yellow */
+            filter: drop-shadow(0 2px 4px rgba(255, 204, 0, 0.3));
+        }
+    }
+}
