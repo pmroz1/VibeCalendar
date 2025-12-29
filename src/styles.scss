@@ -98,30 +98,40 @@ body {
     -webkit-backdrop-filter: blur(10px);
     border-radius: var(--border-radius-lg) !important;
     box-shadow: var(--glass-shadow) !important;
-    padding: 1.5rem !important;
+    padding: 1rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
 }
 
 .p-datepicker-header {
     background: transparent !important;
     border-bottom: 1px solid rgba(0,0,0,0.05) !important;
-    padding-bottom: 1rem !important;
+    padding-bottom: 0.5rem !important;
+    margin-bottom: 0.5rem !important;
 }
 
 .p-datepicker-title {
     font-weight: 700 !important;
-    font-size: 1.2rem !important;
+    font-size: 1.1rem !important;
     color: #1c1c1e !important;
 }
 
+.p-datepicker table {
+    width: 100% !important;
+    margin: 0 auto !important;
+}
+
 .p-datepicker table td {
-    padding: 0.5rem !important;
+    padding: 0.2rem !important;
 }
 
 .p-datepicker table td > span {
     border-radius: 50% !important;
-    width: 2.5rem !important;
-    height: 2.5rem !important;
+    width: 2rem !important;
+    height: 2rem !important;
     color: #1c1c1e !important;
+    font-size: 0.9rem !important;
+    margin: 0 auto !important;
 }
 
 .p-datepicker table td.p-datepicker-today > span {
